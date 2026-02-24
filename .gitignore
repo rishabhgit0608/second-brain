@@ -1,0 +1,8 @@
+venv/
+.env
+chroma_db/
+*.pyc
+*.db
+__pycache__/
+gmail_token.json
+second-brain/
